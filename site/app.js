@@ -38,7 +38,7 @@ const OUTLET_SOURCES = {
 const FLOW_LABELS = {
   perennial: "נחל איתן: זורם כל השנה",
   mixed: "איתן בחלקו",
-  intermittent: "נחל אכזב: זורם בעיקר בחורף",
+  intermittent: "נחל אכזב או עונתי: לא זורם כל השנה",
 };
 
 const AQUIFER_SOURCE = "https://www.jewishvirtuallibrary.org/groundwater-basins-in-israel";

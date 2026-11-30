@@ -158,8 +158,8 @@ class BuildPages(unittest.TestCase):
         for term in ("נחל-איתן", "נחל-אכזב", "נחל-עונתי", "יובל", "פלג", "נפתול", "אגן-ניקוז", "ספיקה", "שיקום-נחלים", "התחתרות", "המוביל-הארצי", "דונם", "מקורות-הירדן", "העשרת-מי-תהום", "משטר-זרימה", "ביצה", "מישור-הצפה", "סדר-נחלים", "שיפוע", "מעיין-פועם"):
             self.assertIn(f'<dt id="{term}">', page)
         self.assertIn(f'href="{html.escape(build_pages.stream_path("נחל-קורן"))}"', page)
-        self.assertIn('href="https://en.wikipedia.org/wiki/Meander" title="Wikipedia" rel="noopener">Meander</a>', page)
-        self.assertIn('rel="noopener">Меандр, излучина</a>', page)
+        self.assertIn('href="https://en.wikipedia.org/wiki/Meander" title="Wikipedia" rel="noopener">Meander; planform</a>', page)
+        self.assertIn('rel="noopener">Меандр, излучина; форма русла в плане</a>', page)
         self.assertIn(f'href="https://he.wikipedia.org/wiki/{build_pages.quote("נפתול", safe="")}"', page)
         korn = build_pages.quote("נחל-קורן", safe="")
         self.assertIn(f'<a href="{html.escape(build_pages.stream_path("נחל-קורן"))}">נחל קורן</a><a class="map-pin" href="/#{korn}"', page)

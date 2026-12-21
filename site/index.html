@@ -43,7 +43,8 @@
         <span>הצג נחלי אכזב ונחלים ללא מידע על זרימה <small id="dry-count"></small></span>
       </label>
     </header>
-    <section id="details" aria-live="polite"></section>
+    <!-- Shown until app.js loads the data and draws the overview, so the text does not wait for the map. -->
+    <section id="details" aria-live="polite"><p class="summary">כ-900 נחלים על המפה. לחצו על נחל כדי לגלות לאיזה אגן הוא שייך, לאן הוא נשפך ומי יובליו.</p></section>
     <footer>
       <details class="about">
         <summary>על המפה</summary>
